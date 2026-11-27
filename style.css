@@ -1,0 +1,45 @@
+
+/* General Style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    color: #2c3e50;
+    font-size: 36px;
+    text-transform: uppercase;
+}
+
+/* Course/Section */
+h4 {
+    color: #3498db;
+    font-size: 18px;
+}
+
+/* About Me */
+p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-top: 30px;
+}
+
+/* List */
+ul {
+    list-style-type: square;
+    display: inline-block;
+    text-align: left;
+    font-size: 18px;
+    color: #555;
+}
+
+/* Background Card Effect */
+body {
+    background: linear-gradient(to right, #dfe9f3, #ffffff);
+}
